@@ -1,2 +1,3 @@
-# super-web-app-0te2
-A web application for modern development workflows
+# Super Web App 0Te2
+
+A web application for modern development workflows.
